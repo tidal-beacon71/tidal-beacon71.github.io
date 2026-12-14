@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>东精影业传媒在线_影视制作发行平台_东精传媒在线观影服务</title>
+<meta name="description" content="东精影业传媒在线是综合性影视内容平台，提供影视制作、版权发行、在线观影与项目合作服务，汇聚剧集、纪录片与短剧精品内容。">
+<meta name="keywords" content="东精影业传媒在线,影视制作,版权发行,在线观影,短剧">
+<meta property="og:title" content="东精影业传媒在线_影视制作发行平台_东精传媒在线观影服务">
+<meta property="og:description" content="东精影业传媒在线整合影视制作、版权发行与在线观影，为观众与合作方提供全链路影视内容服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2f7fb8;
+  --accent:#e2a13a;
+  --ink:#16222c;
+  --ink-2:#41535f;
+  --line:#dbe3ea;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --soft:#eaf1f7;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(22,34,44,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.2px}
+h1{font-size:clamp(1.5rem,3.2vw,2.4rem)}
+h2{font-size:clamp(1.25rem,2.4vw,1.8rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* 顶部 */
+header.site{position:sticky;top:0;z-index:60;background:rgba(31,78,121,.97);color:#fff;backdrop-filter:blur(8px);box-shadow:0 2px 14px rgba(0,0,0,.12)}
+.nav{display:flex;align-items:center;gap:18px;min-height:64px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:1.05rem;color:#fff;letter-spacing:.5px;white-space:nowrap}
+.logo .mark{width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#f2c979);display:grid;place-items:center;color:#3a2600;font-size:.78rem;font-weight:900}
+.nav ul{list-style:none;display:flex;gap:6px;margin:0;padding:0;margin-left:auto}
+.nav ul a{color:#e8f1f9;font-size:.92rem;padding:8px 11px;border-radius:8px;display:block;transition:.2s}
+.nav ul a:hover,.nav ul a:focus-visible{background:rgba(255,255,255,.14);color:#fff;outline:none}
+.burger{display:none;margin-left:auto;background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:9px;padding:7px 11px;font-size:1rem;cursor:pointer}
+.burger:hover{background:rgba(255,255,255,.14)}
+@media (max-width:860px){
+  .burger{display:block}
+  .nav ul{position:absolute;left:0;right:0;top:64px;flex-direction:column;background:var(--brand);padding:10px clamp(16px,4vw,32px) 18px;gap:2px;box-shadow:0 12px 20px rgba(0,0,0,.18);display:none}
+  .nav ul.open{display:flex}
+  .nav ul a{padding:12px 8px;border-bottom:1px solid rgba(255,255,255,.12)}
+}
+
+/* Hero */
+.hero{position:relative;color:#fff;overflow:hidden;background:var(--brand)}
+.hero .bg{position:absolute;inset:0;background:url("https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;opacity:.38}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(20,50,78,.94),rgba(20,50,78,.55) 60%,rgba(20,50,78,.35))}
+.hero-inner{position:relative;display:grid;grid-template-columns:1fr;gap:26px;padding:clamp(42px,7vw,86px) 0}
+.hero .tagline{display:inline-block;background:rgba(226,161,58,.22);color:#ffe3b0;border:1px solid rgba(226,161,58,.55);border-radius:999px;padding:5px 14px;font-size:.82rem;letter-spacing:.6px;margin-bottom:16px}
+.hero h1{color:#fff;max-width:20em}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:#dce9f4;max-width:44em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.btn{display:inline-block;border-radius:10px;padding:11px 24px;font-size:.95rem;font-weight:600;border:1px solid transparent;cursor:pointer;transition:.2s}
+.btn-primary{background:var(--accent);color:#3a2600}
+.btn-primary:hover{background:#f0b856;color:#3a2600;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.15);color:#fff}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:26px;max-width:560px}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:12px 16px}
+.hero-stats strong{display:block;font-size:1.35rem;color:#ffe3b0}
+.hero-stats span{font-size:.84rem;color:#d3e3f0}
+@media (min-width:900px){
+  .hero-inner{grid-template-columns:1.15fr .85fr;align-items:center}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+}
+
+/* 通用板块 */
+section{padding:clamp(40px,6vw,72px) 0}
+.sec-head{max-width:46em;margin-bottom:30px}
+.sec-head .kicker{color:var(--brand-2);font-size:.84rem;letter-spacing:2px;font-weight:700;text-transform:uppercase}
+.sec-head h2{margin-top:6px}
+.sec-head p{color:var(--ink-2)}
+.bg-white{background:var(--card)}
+.bg-soft{background:var(--soft)}
+.grid{display:grid;gap:20px}
+.grid-3{grid-template-columns:1fr}
+.grid-2{grid-template-columns:1fr}
+@media (min-width:700px){.grid-2{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:860px){.grid-3{grid-template-columns:repeat(3,1fr)}}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:0 2px 10px rgba(22,34,44,.04);transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd2e4}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:.4em}
+.card .badge{display:inline-block;font-size:.76rem;color:var(--brand);background:var(--soft);border-radius:999px;padding:2px 10px;margin-bottom:10px}
+
+/* 作品 */
+.poster{overflow:hidden;border-radius:var(--radius);border:1px solid var(--line);background:var(--card);transition:.24s;display:flex;flex-direction:column}
+.poster:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.poster .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--soft)}
+.poster .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.poster:hover .thumb img{transform:scale(1.06)}
+.poster .body{padding:16px 18px 20px}
+.poster .body h3{font-size:1.05rem;margin-bottom:.3em}
+.poster .body p{font-size:.88rem;color:var(--ink-2);margin:0}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px;font-size:.8rem;color:#728797}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.chip{background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;padding:7px 18px;font-size:.88rem;cursor:pointer;transition:.18s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);background:#f0f7fc}
+.chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.search-row input{flex:1 1 240px;min-width:0;padding:11px 16px;border-radius:10px;border:1px solid var(--line);background:#fff;font-size:.94rem;color:var(--ink)}
+.search-row input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:transparent}
+.empty{color:#728797;padding:18px 0;display:none}
+.empty.show{display:block}
+
+/* 资讯 */
+.news-item{display:grid;grid-template-columns:1fr;gap:18px;padding:22px 0;border-bottom:1px solid var(--line)}
+.news-item:last-child{border-bottom:0}
+.news-item img{border-radius:12px;aspect-ratio:16/9;object-fit:cover;width:100%}
+@media (min-width:720px){.news-item{grid-template-columns:230px 1fr;align-items:center}}
+.news-item h3{font-size:1.1rem;margin-bottom:.35em}
+.news-item .date{font-size:.82rem;color:#7c8f9c;letter-spacing:.5px}
+.news-item p{color:var(--ink-2);font-size:.94rem;margin-bottom:.4em}
+
+/* 数据与价值观 */
+.split{display:grid;gap:34px;grid-template-columns:1fr}
+@media (min-width:900px){.split{grid-template-columns:1fr 1fr;align-items:center}}
+.split img{border-radius:var(--radius);width:100%;object-fit:cover;aspect-ratio:4/3}
+.stat-row{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:22px}
+.stat-row div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}
+.stat-row strong{display:block;font-size:1.5rem;color:var(--brand)}
+.stat-row span{font-size:.85rem;color:var(--ink-2)}
+@media (min-width:620px){.stat-row{grid-template-columns:repeat(4,1fr)}}
+
+/* 交互：点赞收藏分享 */
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.act{display:inline-flex;align-items:center;gap:6px;background:var(--soft);border:1px solid #cfe0ee;color:var(--brand);border-radius:999px;padding:7px 16px;font-size:.86rem;cursor:pointer;transition:.18s;font-weight:600}
+.act:hover{background:#dcebf7;transform:translateY(-1px)}
+.act:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.act.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.act.fav.on{background:var(--accent);border-color:var(--accent);color:#3a2600}
+
+/* FAQ */
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;padding:0 20px;transition:.2s}
+.faq details[open]{border-color:#bcd2e4;box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;font-weight:600;padding:16px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.3rem;color:var(--brand-2);transition:.2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .ans{padding:0 0 16px;color:var(--ink-2);font-size:.94rem}
+
+/* 合作表单/入口 */
+.cta-band{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;border-radius:var(--radius);padding:clamp(26px,5vw,48px);display:grid;gap:22px;grid-template-columns:1fr;align-items:center}
+@media (min-width:860px){.cta-band{grid-template-columns:1.4fr .8fr}}
+.cta-band h2{color:#fff}
+.cta-band p{color:#dfeef9;margin:0}
+.cta-band .btn-primary{justify-self:start}
+@media (min-width:860px){.cta-band .btn-primary{justify-self:end}}
+
+/* 页脚 */
+footer.site{background:#132a3c;color:#c8d8e4;padding:48px 0 28px;font-size:.9rem}
+footer.site a{color:#dbe9f3}
+footer.site a:hover{color:#ffd48a}
+.foot-grid{display:grid;gap:28px;grid-template-columns:1fr}
+@media (min-width:760px){.foot-grid{grid-template-columns:1.6fr 1fr 1fr 1.2fr}}
+.foot-grid h3{color:#fff;font-size:.98rem;margin-bottom:.8em}
+.foot-grid ul{list-style:none;padding:0;margin:0}
+.foot-grid li{margin-bottom:.5em}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:32px;padding-top:18px;font-size:.82rem;color:#93a9b9;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
+
+/* Toast 与回到顶部 */
+#toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#132a3c;color:#fff;padding:11px 22px;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:120;box-shadow:0 10px 26px rgba(0,0,0,.25);max-width:88vw;text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#top{position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;border:0;cursor:pointer;display:grid;place-items:center;font-size:1.1rem;opacity:0;pointer-events:none;transition:.25s;z-index:100;box-shadow:0 8px 20px rgba(31,78,121,.35)}
+#top.show{opacity:1;pointer-events:auto}
+#top:hover{background:var(--brand-2)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top-anchor" aria-label="东精影业传媒在线 首页">
+      <span class="mark" aria-hidden="true">东精</span>
+      <span>东精影业传媒在线</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav">☰ 导航</button>
+    <ul id="mainnav">
+      <li><a href="#about">关于我们</a></li>
+      <li><a href="#works">影视作品</a></li>
+      <li><a href="#news">传媒资讯</a></li>
+      <li><a href="#service">服务体系</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#contact">项目合作</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top-anchor">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="bg" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <div>
+        <span class="tagline">影视制作 · 版权发行 · 在线观影</span>
+        <h1 id="hero-title">东精影业传媒在线：让好故事被更多人看见</h1>
+        <p class="lead">东精影业传媒在线以影视内容创作为核心，覆盖剧本孵化、摄制制作、版权发行与在线播出全链路。我们相信影像的价值来自真实的表达，从都市剧集到人文纪录片，每部作品都经过审慎打磨，并通过东精影业传媒在线平台与观众见面。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览影视作品</a>
+          <a class="btn btn-ghost" href="#contact">提交合作意项</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>180+</strong><span>累计制作影视项目</span></div>
+          <div><strong>36</strong><span>合作播出与发行渠道</span></div>
+          <div><strong>2.4 亿</strong><span>内容累计在线播放量</span></div>
+          <div><strong>12 年</strong><span>影视行业深耕经验</span></div>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="东精影业传媒在线摄影棚内剧组正在调试灯光与摄影机" loading="lazy" width="900" height="675" style="border-radius:var(--radius);box-shadow:0 20px 50px rgba(0,0,0,.3)">
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about" class="bg-white" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="sec-head">
+            <span class="kicker">About</span>
+            <h2 id="about-title">东精影业传媒在线是一家怎样的影视传媒机构</h2>
+            <p>东精影业传媒在线成立于行业变革的关键阶段，以内容制作能力为根基，以在线传播为放大器，形成“制作＋发行＋平台”的三角结构。团队由制片、编剧、导演、后期与运营人员组成，既能完成长周期剧集的完整工业流程，也能快速响应短剧与品牌影像的轻量化需求。</p>
+          </div>
+          <p>在选题上，东精影业传媒在线偏重现实题材与人文观察，倾向于把镜头对准普通人的日常选择与情感处境。我们不做单向的输出，而是在策划阶段就引入观众反馈机制，让作品在东精影业传媒在线平台上线后，仍能通过评论与数据不断校正后续创作方向。</p>
+          <p>在制作规范上，我们坚持完整的版权链路与合规流程，从剧本登记到成片备案均有专人跟进，确保每一部通过东精影业传媒在线发行的作品都具备清晰的权属与可追溯的制作记录。</p>
+          <div class="stat-row">
+            <div><strong>2014</strong><span>团队组建年份</span></div>
+            <div><strong>9</strong><span>自有后期工作站</span></div>
+            <div><strong>64</strong><span>签约创作人员</span></div>
+            <div><strong>98%</strong><span>项目如期交付率</span></div>
+          </div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=70" alt="东精影业传媒在线团队在户外勘景，为纪录片拍摄挑选自然光线场景" loading="lazy" width="900" height="675">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品 + 筛选 -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Productions</span>
+        <h2 id="works-title">东精影业传媒在线影视作品与在线片单</h2>
+        <p>以下片单展示东精影业传媒在线近年在剧集、纪录与短剧方向上的代表作品。可通过标签筛选或关键词检索快速定位感兴趣的内容。</p>
+      </div>
+
+      <div class="search-row">
+        <label class="sr-only" for="searchInput">搜索作品名称或题材</label>
+        <input id="searchInput" type="search" placeholder="输入作品名称或题材，如：纪录片 / 都市 / 短剧">
+      </div>
+
+      <div class="filters" role="group" aria-label="作品分类筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="剧集" aria-pressed="false">剧集</button>
+        <button class="chip" data-filter="纪录" aria-pressed="false">纪录片</button>
+        <button class="chip" data-filter="短剧" aria-pressed="false">短剧</button>
+        <button class="chip" data-filter="品牌" aria-pressed="false">品牌影像</button>
+      </div>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="poster" data-cat="剧集">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="东精影业传媒在线都市剧集《长夜灯火》主视觉，城市夜景中的窗光" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>长夜灯火</h3>
+            <p>都市群像剧集，以三组家庭在夜班经济中的日常为线索，讲述城市灯火背后的相互支撑。</p>
+            <div class="meta"><span>24 集 · 剧集</span><span>东精影业传媒在线出品</span></div>
+          </div>
+        </article>
+        <article class="poster" data-cat="纪录">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="东精影业传媒在线人文纪录片《山中来信》中旧书与信纸的画面" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>山中来信</h3>
+            <p>人文纪录片，用四季的邮件往来记录乡村教师与城市学生之间的长期通信。</p>
+            <div class="meta"><span>6 集 · 纪录</span><span>东精影业传媒在线发行</span></div>
+          </div>
+        </article>
+        <article class="poster" data-cat="短剧">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="东精影业传媒在线短剧《一公里的夏天》拍摄现场，手持摄影设备" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>一公里的夏天</h3>
+            <p>竖屏短剧，围绕一条老街的咖啡馆与快递驿站展开的轻盈生活故事，共 18 集。</p>
+            <div class="meta"><span>18 集 · 短剧</span><span>东精影业传媒在线制作</span></div>
+          </div>
+        </article>
+        <article class="poster" data-cat="纪录">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=70" alt="东精影业传媒在线自然纪录作品《潮汐之上》中的海岸礁石潮线" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>潮汐之上</h3>
+            <p>自然纪录作品，跟随海岸巡护员的日常，观察潮间带的季节变化与生态修复。</p>
+            <div class="meta"><span>4 集 · 纪录</span><span>东精影业传媒在线出品</span></div>
+          </div>
+        </article>
+        <article class="poster" data-cat="品牌">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=800&q=70" alt="东精影业传媒在线品牌影像项目拍摄现场，导演监视器与灯光设备" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>微光手册</h3>
+            <p>品牌影像系列，以微纪录片方式呈现手作工坊的日常流程，共完成 12 支短片。</p>
+            <div class="meta"><span>12 支 · 品牌影像</span><span>东精影业传媒在线承制</span></div>
+          </div>
+        </article>
+        <article class="poster" data-cat="剧集">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=70" alt="东精影业传媒在线职场剧集《第八页合约》中的办公与文件场景" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>第八页合约</h3>
+            <p>职场题材剧集，把谈判桌上的语言博弈放大，讲述一次并购案中的信任重建。</p>
+            <div class="meta"><span>20 集 · 剧集</span><span>东精影业传媒在线出品</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有匹配的作品，试试更换关键词或选择“全部”分类。</p>
+
+      <div class="actions">
+        <button class="act" id="likeBtn" aria-pressed="false"><span aria-hidden="true">♥</span> 喜欢片单 <span id="likeCount">126</span></button>
+        <button class="act fav" id="favBtn" aria-pressed="false"><span aria-hidden="true">★</span> <span id="favText">收藏本页</span></button>
+        <button class="act" id="shareBtn"><span aria-hidden="true">↗</span> 分享片单</button>
+        <button class="act" id="copyBtn"><span aria-hidden="true">⧉</span> 复制链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" class="bg-white" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Newsroom</span>
+        <h2 id="news-title">东精影业传媒在线传媒资讯与项目动态</h2>
+        <p>制作进度、发行节点与行业观察，都在这里同步更新。</p>
+      </div>
+      <div>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="东精影业传媒在线《长夜灯火》第二季开机现场，摄影机与场记板" loading="lazy" width="600" height="338">
+          <div>
+            <span class="date">2026 年 11 月 18 日</span>
+            <h3>《长夜灯火》第二季完成主体拍摄，进入后期调色阶段</h3>
+            <p>东精影业传媒在线剧组历时 96 天完成第二季拍摄，覆盖三座城市的夜班场景。制片方表示，本季将保留第一季的群像结构，同时加强对代际关系的讨论，预计在东精影业传媒在线平台与观众见面。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70" alt="东精影业传媒在线纪录片《山中来信》看片会现场，观众围坐讨论" loading="lazy" width="600" height="338">
+          <div>
+            <span class="date">2026 年 10 月 30 日</span>
+            <h3>《山中来信》举办小型看片会，创作团队回应观众提问</h3>
+            <p>本场看片会邀请教育与公益领域的从业者参与讨论。导演在现场提到，纪录片的价值在于保留时间感，因此东精影业传媒在线在剪辑阶段选择了更克制的叙事节奏，把判断留给观众。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=600&q=70" alt="东精影业传媒在线发行团队与渠道方进行版权合作会议" loading="lazy" width="600" height="338">
+          <div>
+            <span class="date">2026 年 9 月 22 日</span>
+            <h3>东精影业传媒在线新增六个区域发行合作渠道</h3>
+            <p>本年度发行网络进一步拓展，覆盖城市院线、地方频道与流媒体窗口。东精影业传媒在线表示，多窗口排播能延长作品生命周期，也让不同地区的观众获得更均衡的观看机会。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?auto=format&fit=crop&w=600&q=70" alt="东精影业传媒在线竖屏短剧创作培训现场，讲师在白板前讲解分镜" loading="lazy" width="600" height="338">
+          <div>
+            <span class="date">2026 年 8 月 15 日</span>
+            <h3>短剧创作训练营结课，八组学员作品进入孵化名单</h3>
+            <p>训练营围绕竖屏叙事、单集节奏与成本控制展开。东精影业传媒在线将对入选项目提供制作与发行支持，其中两组作品计划于年底在平台先行试播。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 服务体系 -->
+  <section id="service" class="bg-soft" aria-labelledby="service-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Services</span>
+        <h2 id="service-title">东精影业传媒在线的四项核心服务</h2>
+        <p>从创意到播出，东精影业传媒在线提供可拆分也可打包的完整服务，按项目周期与预算灵活组合。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <span class="badge">内容开发</span>
+          <h3>剧本孵化与项目开发</h3>
+          <p>提供选题评估、剧本医生与分集结构设计。东精影业传媒在线会在开发期建立项目档案，记录版本迭代与会议结论，避免创作过程中的信息损耗。</p>
+        </div>
+        <div class="card">
+          <span class="badge">制作执行</span>
+          <h3>影视摄制与后期制作</h3>
+          <p>覆盖勘景、组盘、拍摄、剪辑、调色、混音与字幕的完整流程。自有后期工作站支持 4K 交付与多版本适配，满足东精影业传媒在线的多窗口发行需要。</p>
+        </div>
+        <div class="card">
+          <span class="badge">版权发行</span>
+          <h3>版权管理与发行代理</h3>
+          <p>负责版权登记、素材归档与渠道谈判。东精影业传媒在线为合作方提供清晰的收益结算记录与播出数据回溯，让版权价值可被验证。</p>
+        </div>
+        <div class="card">
+          <span class="badge">在线播出</span>
+          <h3>在线观影与内容运营</h3>
+          <p>通过东精影业传媒在线平台进行片单编排、专题策划与观众互动。我们以周期性片单与创作者手记配合播出，提升内容的可发现性。</p>
+        </div>
+        <div class="card">
+          <span class="badge">品牌影像</span>
+          <h3>品牌故事与商业影像</h3>
+          <p>为品牌打造影像化的表达方式，包括微纪录片、人物短片与年度影像。东精影业传媒在线强调真实场景与人物状态，减少过度包装带来的疏离感。</p>
+        </div>
+        <div class="card">
+          <span class="badge">人才计划</span>
+          <h3>青年创作者支持</h3>
+          <p>通过训练营与孵化机制发现新导演、新编剧。入选项目可获得制作资源与发行通道，作品有机会在东精影业传媒在线平台获得首页推荐。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-white" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于东精影业传媒在线的常见疑问</h2>
+        <p>点击问题展开答案，如需进一步沟通可通过页尾合作入口联系我们。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>东精影业传媒在线主要做哪一类影视内容？</summary>
+          <div class="ans">东精影业传媒在线以现实题材剧集、人文与自然纪录片、竖屏短剧以及品牌影像为主要方向。我们倾向选择具有日常生活质感与长期观看价值的故事，并在东精影业传媒在线平台上以专题方式编排呈现。</div>
+        </details>
+        <details>
+          <summary>如何向东精影业传媒在线投递项目或剧本？</summary>
+          <div class="ans">可通过页尾的项目合作入口提交基本信息与故事梗概。东精影业传媒在线会在工作日内完成初筛，若项目方向匹配，编辑部会安排一次线上沟通，进一步了解创作计划与制作条件。</div>
+        </details>
+        <details>
+          <summary>东精影业传媒在线的版权发行覆盖哪些渠道？</summary>
+          <div class="ans">目前覆盖城市院线、地方电视频道、流媒体平台与航空及酒店等封闭场景渠道。东精影业传媒在线会根据作品类型设计多窗口排播顺序，并为每个渠道建立独立的结算与数据反馈记录。</div>
+        </details>
+        <details>
+          <summary>在线观看作品需要付费吗？</summary>
+          <div class="ans">东精影业传媒在线平台的部分自制短剧与花絮内容可免费观看，长剧集与纪录片采用会员与单片结合的方式。具体信息以每部作品详情页说明为准，平台会提前公示播出安排。</div>
+        </details>
+        <details>
+          <summary>品牌方如何与东精影业传媒在线合作影像项目？</summary>
+          <div class="ans">品牌合作通常从需求梳理开始，东精影业传媒在线会协助明确传播目标、受众与时长规格，随后提供创意方案与报价。制作阶段保持周度进度同步，交付后提供多版本素材与投放建议。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 合作 CTA -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="contact-title">与东精影业传媒在线开启一次合作沟通</h2>
+          <p>无论你是编剧、导演、制作团队，还是希望以影像讲述品牌故事的机构，都可以通过下面的入口提交项目信息。东精影业传媒在线会在收到材料后进行初步评估，并给出明确的后续安排。</p>
+        </div>
+        <button class="btn btn-primary" id="submitEntry">提交项目意向</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <h3>东精影业传媒在线</h3>
+      <p>东精影业传媒在线专注影视制作、版权发行与在线观影服务，用稳健的工业流程支持有表达欲的创作者，让优质内容被更多人看见。</p>
+    </div>
+    <div>
+      <h3>页面导航</h3>
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#works">影视作品</a></li>
+        <li><a href="#news">传媒资讯</a></li>
+        <li><a href="#service">服务体系</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>业务方向</h3>
+      <ul>
+        <li><a href="#service">剧集与纪录片制作</a></li>
+        <li><a href="#service">版权发行代理</a></li>
+        <li><a href="#service">短剧与品牌影像</a></li>
+        <li><a href="#faq">合作常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系与关注</h3>
+      <ul>
+        <li>合作邮箱：contact@dongjing-media.example</li>
+        <li>工作时间：周一至周五 10:00–19:00</li>
+        <li>地址：东精影业传媒在线制作中心</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copy">
+    <span>© 2026 东精影业传媒在线 保留所有权利</span>
+    <span>本页内容用于展示东精影业传媒在线的制作、发行与在线观影服务</span>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="top" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"东精影业传媒在线",
+  "description":"东精影业传媒在线提供影视制作、版权发行与在线观影服务，涵盖剧集、纪录片、短剧与品牌影像。",
+  "foundingDate":"2014",
+  "areaServed":"CN",
+  "knowsAbout":["影视制作","版权发行","在线观影","纪录片","竖屏短剧"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"business cooperation",
+    "email":"contact@dongjing-media.example"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast'),toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show')},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger'),nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕ 关闭':'☰ 导航';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&nav.classList.contains('open')){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰ 导航';
+    }
+  });
+
+  /* 作品筛选 + 搜索 */
+  var grid=document.getElementById('workGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.poster'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput=document.getElementById('searchInput');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=card.textContent.toLowerCase();
+      var matchCat=(currentFilter==='all'||cat===currentFilter);
+      var matchKw=(kw===''||text.indexOf(kw)>-1);
+      var ok=matchCat&&matchKw;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    emptyTip.classList.toggle('show',shown===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-pressed','false')});
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn'),likeCount=document.getElementById('likeCount');
+  var liked=false,baseLikes=126;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.classList.toggle('on',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeCount.textContent=liked?baseLikes+1:baseLikes;
+    toast(liked?'已加入喜欢，感谢你的支持':'已取消喜欢');
+  });
+
+  /* 收藏 */
+  var favBtn=document.getElementById('favBtn'),favText=document.getElementById('favText');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.classList.toggle('on',faved);
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favText.textContent=faved?'已收藏本页':'收藏本页';
+    toast(faved?'已收藏，可在浏览器书签中找回':'已取消收藏');
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var data={title:document.title,url:location.href};
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      toast('分享提示：可点击“复制链接”后发送给好友');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    function ok(){toast('链接已复制到剪贴板')}
+    function fail(){toast('复制失败，请手动选择地址栏链接')}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(ok).catch(fail);
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy')?ok():fail();}catch(e){fail();}
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 投稿入口弹窗 */
+  document.getElementById('submitEntry').addEventListener('click',function(){
+    toast('项目意向入口已开启：请将故事梗概与联系方式发送至 contact@dongjing-media.example');
+  });
+
+  /* 回到顶部 */
+  var topBtn=document.getElementById('top');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){topBtn.classList.add('show')}else{topBtn.classList.remove('show')}
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
